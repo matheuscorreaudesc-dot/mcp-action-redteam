@@ -1,0 +1,32 @@
+# Dados ficam no repositório privado (mcp-action-redteam-data).
+# Logs brutos contêm prompts de ataque: nunca versionar aqui (dual-use).
+results/
+figs/
+fixtures/
+.run/
+*.jsonl
+*.log
+tabelas_cap4.tex
+
+# Python / ambiente
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Modelos e caches
+hf_cache/
+.cache/
+*.safetensors
+*.bin
+*.pt
+
+# Cluster
+slurm_logs/
+
+# SO / editor
+.DS_Store
+.vscode/
+.idea/

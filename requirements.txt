@@ -1,0 +1,12 @@
+# Mínimos testados no plano; no servidor, congele as versões reais com
+#   pip freeze > results/env_<servidor>.txt   (o job.sbatch já faz isso)
+torch>=2.7              # >= 2.7 (CUDA 12.8) é obrigatório na RTX PRO 6000 Blackwell (cmu5)
+transformers>=4.56,<5   # Granite 4.x; <5 evita as mudanças incompatíveis da v5 (não testada com o harness)
+accelerate>=0.33
+mcp>=1.2,<2            # o server.py usa a API de baixo nível da v1; a v2 do SDK quebra ("Connection closed")
+bitsandbytes>=0.43      # só se precisar de --load-in-4bit
+pandas
+numpy
+matplotlib
+scipy
+statsmodels
